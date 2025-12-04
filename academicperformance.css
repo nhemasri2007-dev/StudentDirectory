@@ -1,0 +1,62 @@
+h1
+{
+    text-align: center;
+}
+body,html
+{
+    width: 100%;
+    height: 100%;
+    margin: 0%;
+    
+}
+section
+{
+  height: calc(100%-100px);
+  overflow: auto;
+}
+#studentdata {
+    margin: 20px auto;
+    width: 95%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 0.899rem;
+    background: white;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+thead {
+    background: rgb(208, 208, 247);
+}
+
+thead th {
+    padding: 12px;
+    font-weight: bold;
+    font-size: 17px;
+    text-align: center;
+}
+
+td 
+{
+    padding: 10px;
+    border-bottom: 1px solid rgb(247, 231, 231);
+    text-align: center;
+}
+
+
+.header h1 {
+    text-align: center;
+    padding: 15px;
+    font-size: 35px;
+    background-color: rgb(208, 208, 247);
+}
+
+.footer {
+    text-align: center;
+    padding: 12px;
+    font-size: 18px;
+}
